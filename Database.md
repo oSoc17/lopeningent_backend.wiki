@@ -1,5 +1,3 @@
-# Database Documentation
-
 We've decided to go for a relational database system to store all the node, edge, logging and user information, namely PostgreSQL. Before this change, all the node and edge information including metadata was stored inside a combination of .json files which had to be reprocessed every time the server started. The user data was stored inside Firebase, and the edge ratings were stored inside mongodb. 
 
 We felt it was nessecary to provide a robust and central data storage solution. This way, we were able to reduce complexity of the preprocessing and algorithm code, and improve the ease of use.
