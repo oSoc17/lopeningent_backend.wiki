@@ -8,6 +8,14 @@ We felt it was nessecary to provide a robust and central data storage solution. 
 * [2. Maintenance](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-maintenance)
 * [3. Tables](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-tables)
     * [3.1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#31-node-table)
+    * [3.2 Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#32-edge-table)
+    * [3.3 Edge & Node Join Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#33-edge--node-join-table)
+    * [3.4 POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#34-poi-table)
+    * [3.5 Route Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#35-route-table)
+    * [3.6 Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#36-users-table)
+
+
+
 
 ## 1. Setup
 
