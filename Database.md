@@ -39,7 +39,7 @@ We chose to use a JSON structure because this allows for more flexibility if ext
 |-----------------|:---------:|------------------------------------:|
 | eid         	  | SERIAL	  | 234245125161      					|
 | rating          | REAL      | 4.5 								|
-| meta       	  | JSON	  | { "water": true, "tourism": true } 	|
+| tags       	  | VARCHAR(128)[]	  | ["Water", "Tourism", "Park"] 	|
 
 | **Constraint Name** | **Type**                   | **Column(s)** |
 |-------------------  |:--------------------------:|--------------:|
