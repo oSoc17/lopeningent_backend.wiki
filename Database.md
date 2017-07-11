@@ -2,13 +2,13 @@ We've decided to go for a relational database system to store all the node, edge
 
 We felt it was nessecary to provide a robust and central data storage solution. This way, we were able to reduce complexity of the preprocessing and algorithm code, and improve the ease of use.
 
-## 1. Setup (YET TO WRITE)
+## 1. Setup
 
-This is going to give installation instructions (Both production and development versions)
+How should I setup the database, where do I get the data? (I'm still writing this)
 
-## 2. Connection Information (YET TO WRITE)
+## 2. Maintenance
 
-Hosting information and who to contact to gain access to the database.
+How do update the data inside the database? (I'm still writing this)
 
 ## 3. Tables
 
