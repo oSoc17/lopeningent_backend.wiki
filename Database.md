@@ -2,6 +2,13 @@ We've decided to go for a relational database system to store all the node, edge
 
 We felt it was nessecary to provide a robust and central data storage solution. This way, we were able to reduce complexity of the preprocessing and algorithm code, and improve the ease of use.
 
+# Table of Contents
+
+* [1. Setup](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-setup)
+* [2. Maintenance](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-maintenance)
+* [3. Tables](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-tables)
+    * [3.1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#31-node-table)
+
 ## 1. Setup
 
 How should I setup the database, where do I get the data? (I'm still writing this)
