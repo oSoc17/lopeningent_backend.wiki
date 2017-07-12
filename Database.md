@@ -72,7 +72,6 @@ The `edge_nodes` join table contains the m-n relationship between `nodes` and `e
 
 | **Constraint Name** | **Type**      | **Column(s)** 						|
 |---------------------|:-------------:|------------------------------------:|
-| edge\_nodes\_pkey   | PRIMARY KEY	  | (eid, nid) 	  						|
 | edges_fkey		  | FOREIGN KEY   | eid -> edges.eid (CASCADES)			|
 | nodes_fkey		  | FOREIGN KEY   | nid -> nodes.nid (CASCADES)			|
 
