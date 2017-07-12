@@ -112,7 +112,7 @@ The user id that is stored in this table is the same id that is used by firebase
 
 | **Column Name** | **Type**     | **Example**     				  |
 |-----------------|:------------:|-------------------------------:|
-| uid         	  | SERIAL	     |  5161  			      	      |
+| uid         	  | INTEGER	     |  5161  			      	      |
 | avg_speed		  | REAL 		 |  12,13 (km/h)			      |
 | avg_heartrate	  | INTEGER 	 |  132							  |
 | avg_distance	  | INTEGER 	 |  591   (m)					  |
