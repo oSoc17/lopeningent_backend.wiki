@@ -1,4 +1,4 @@
-## 1. Node Table
+## Node Table
 
 | **Column Name** | **Type**  | **Example**           |
 |-----------------|:---------:|----------------------:|
@@ -9,7 +9,7 @@
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey          | PRIMARY KEY   | nid    	      |
 
-## 2. Edge Table
+## Edge Table
 
 | **Column Name** | **Type**        | **Example**         		    |
 |-----------------|:---------------:|--------------------------------------:|
@@ -26,7 +26,7 @@
 | from_fkey           | FOREIGN KEY                | from_node -> nodes.nid |
 | rating_cap          | CHECK if (0.0 <= r <= 5.0) | rating                 |
 
-## 3. POI Table
+## POI Table
 
 | **Column Name** | **Type**     | **Example**     		  |
 |-----------------|:------------:|-------------------------------:|
@@ -40,7 +40,7 @@
 |-------------------  |:-------------:|--------------:|
 | pois_pkey           | PRIMARY KEY   | pid   	      |
 
-## 4. Users Table
+## Users Table
 
 | **Column Name** | **Type**     | **Example**     	          |
 |-----------------|:------------:|-------------------------------:|
