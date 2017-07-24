@@ -4,32 +4,12 @@ We felt it was nessecary to provide a robust and central data storage solution. 
 
 # Table of Contents
 
-* [1. Setup](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-setup)
-* [2. Maintenance](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-maintenance)
-* [3. Tables](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-tables)
-    * [3.1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#31-node-table)
-    * [3.2 Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#32-edge-table)
-    * [3.3 Edge & Node Join Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#33-edge--node-join-table)
-    * [3.4 POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#34-poi-table)
-    * [3.5 Route Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#35-route-table)
-    * [3.6 Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#36-users-table)
+    * [1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-node-table)
+    * [2 Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-edge-table)
+    * [3 POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-poi-table)
+    * [4 Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#4-users-table) 
 
-
-
-
-## 1. Setup
-
-How should I setup the database, where do I get the data? (I'm still writing this)
-
-## 2. Maintenance
-
-How do update the data inside the database? (I'm still writing this)
-
-## 3. Tables
-
-This section has a short overview of all the tables inside of the database, their columns and their constraints. 
-
-### 3.1 Node Table
+## 1. Node Table
 
 The `nodes` table contains every `(lat, lon)` combination corresponding to street junctions on the Open Street Map data. These should only contain nodes that are actually runnable by people. Nodes that are on highways should be left out. 
 
@@ -44,7 +24,7 @@ Nodes are not supposed to have metadata. This is attached to edges instead, sinc
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey      	  | PRIMARY KEY	  | nid    	      |
 
-### 3.2 Edge Table
+## 2 Edge Table
 
 The `edges` table contains an `eid` uniquely identifying every edge so it can be paired up with nodes in the `edge_nodes` table later on. The `meta` column provides storage for a `JSON` structure which contains a key/value mapping between a certain attribute and a boolean signifying if the egde has this attribute. 
 
@@ -61,21 +41,7 @@ We chose to use a JSON structure because this allows for more flexibility if ext
 | edges_pkey      	  | PRIMARY KEY				   | eid      	   |
 | rating_cap          | CHECK if (0.0 <= r <= 5.0) | rating        |
 
-### 3.3 Edge & Node Join Table
-
-The `edge_nodes` join table contains the m-n relationship between `nodes` and `edges`. Every edge can have multiple nodes, and a node can be present in multiple edges. 
-
-| **Column Name** | **Type**  | **Example**     |
-|-----------------|:---------:|----------------:|
-| eid         	  | INTEGER	  | 234245125161  	|
-| nid       	  | INTEGER	  | 234245125162   	|
-
-| **Constraint Name** | **Type**      | **Column(s)** 						|
-|---------------------|:-------------:|------------------------------------:|
-| edges_fkey		  | FOREIGN KEY   | eid -> edges.eid (CASCADES)			|
-| nodes_fkey		  | FOREIGN KEY   | nid -> nodes.nid (CASCADES)			|
-
-### 3.4 POI Table
+## 3 POI Table
 
 The `pois` table holds all the POI points and their metadata. This data gets evaluated by a preprocessing algorithm and updates the edge metadata for the routing algorithm. It is also used to return a list of interesting points to display them on the map for better lookup by the users.
 
@@ -91,21 +57,7 @@ The `pois` table holds all the POI points and their metadata. This data gets eva
 |-------------------  |:-------------:|--------------:|
 | pois_pkey      	  | PRIMARY KEY	  | pid   	      |
 
-### 3.5 Route Table
-The route table is made for the logging of ratings given by the users. When a route is requested by the application, a new entry is made in the table. The id's of the used edges are saved in this entry. When the user gives a rating, the id's will be used to find the corresponding edges and update their ratings. When no rating is given to a route, it gets deleted.
-
-| **Column Name** | **Type**     | **Example**     				  |
-|-----------------|:------------:|-------------------------------:|
-| rid         	  | SERIAL	     |  5161  			      	      |
-| edges_list	  | INT[]		 | [3,500,32,94,58] 			  |
-| route_rating	  | SMALLINT	 | 7							  |
-| time_requested  | timestamp with timezone | 2004-10-19 10:23:54+02 	|
-
-| **Constraint Name** | **Type**      | **Column(s)** |
-|-------------------  |:-------------:|--------------:|
-| routes_pkey      	  | PRIMARY KEY	  | rid			  |
-
-### 3.6 Users Table
+## 4 Users Table
 
 The user id that is stored in this table is the same id that is used by firebase. The other fields are just statistics of the user, that are given by the application.
 
