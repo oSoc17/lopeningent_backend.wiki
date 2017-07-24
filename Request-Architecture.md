@@ -63,12 +63,14 @@ Updates or inserts the statistics of the user corresponding to the received toke
 # `/poi/coords`
 
 ## Description
+Gives a response with all the points of interest that are near the generated route. This contains the title of the POI, a small description and an image-url.
 
 ## Body Structure
 
 # `/poi/types`
 
 ## Description
+Gives all the possible POI-tags the server accepts.
 
 ## Body Structure
 
