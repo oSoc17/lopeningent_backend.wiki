@@ -16,6 +16,13 @@ $ sudo git pull https://github.com/oSoc17/lopeningent_backend.git /opt/lopeninge
 
 After this is done, you should have a group `lopeningent-dev` to which you can add users if you want to give them access to the `/opt/lopeningent` folder containing the latest source code of the project.
 
+Oh, and while you're at it, make sure the port 8000 is enabled through `ufw` or whatever firewall you're using.
+```
+$ sudo ufw allow 8000
+$ sudo ufw disable
+$ sudo ufw enable
+```
+
 Now we can build the containers by doing the following:
 
 ```
@@ -38,4 +45,10 @@ $ docker-compose up -d
 ```
 
 Might fail the first time, again, you can just run in twice and it should work.
+
+# Missing Pieces
+
+There are a few things missing which should be added for a real production environment. Currently, the PostgreSQL database isn't using a password because it's running on localhost. This is fine for our testing purposes but in a real environment you should probably consider adding one. Additionally, you might want to keep your passwords in an environment variable so they don't get pushed to GitHub. 
+
+Another major thing that's missing is a more robust HTTP server in front of the Django server. Originally this was `gunicorn` but I think it might be better to migrate to `nginx` or use both. You should also consider getting an HTTPS certificate from Letsencrypt. As these are all things we needed a domain name for, we haven't been able to set that up yet. But I can point you in the direction of some resources that could help with this, namely: [gunicorn](http://gunicorn.org/), [nginx/letsencrypt docker container](https://hub.docker.com/r/linuxserver/letsencrypt/).
 
