@@ -1,4 +1,4 @@
-All the requests are POST-requests where all the parameters are sent in the body (x-www-form-urlencoded). Everyone can use the route and poi urls, but for the stats you'll need to be logged in as user in the android app.
+All the requests are POST-requests where all the parameters are sent in the body (x-www-form-urlencoded). Everyone can use the route and poi urls, but for the stats you'll need to be logged in as a user in the android app.
 
 # `/route/generate`
 
@@ -18,25 +18,40 @@ When using this request the server generates a route starting and ending in a ce
 
 ## Description
 
-## Body Structure
-
-# `/route/return`
-
-## Description
+This generates a route leading the user back to his starting point. This is mainly used if the user wants a longer or shorter route or if the user went off-route and a new route is needed.
 
 ## Body Structure
+
+**visited_path**: the route that the user used to run.
+
+**lon, lat**: position of the user.
+
+**distance**: The preferred distance to the starting point.
 
 # `/stats/check`
 
 ## Description
+Check out the current statistics in the database of the specified user. Used mainly for synchronization between the app and the database. The response of this request are all the runing statistics and edit time.
 
 ## Body Structure
+
+**android_token**: The token generated on the app by firebase (for IOS, firebase can also be used). This is used on our server to verify and identify users.
 
 # `/stats/update`
 
 ## Description
+Updates or inserts the statistics of the user corresponding to the received token.
 
 ## Body Structure
+        
+**android_token**
+**avg_heartrate**: Average heartrate of the user
+**avg_distance**: Average distance that the user runs
+**tot_distance**: Total distance ran
+**tot_duration**: Total time spent running
+**avg_duration**: Average duration of a run
+**runs**: Amount of runs the user made
+**edit_time**: [Epoch](https://en.wikipedia.org/wiki/Unix_time) time for when the stats were last edited in milliseconds
 
 # `/poi/coords`
 
