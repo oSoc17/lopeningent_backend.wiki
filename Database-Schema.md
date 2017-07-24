@@ -1,9 +1,3 @@
-# Table of Contents
-- [1. Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-node-table)
-- [2. Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-edge-table)
-- [3. POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-poi-table)
-- [4. Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#4-users-table) 
-
 ## 1. Node Table
 
 | **Column Name** | **Type**  | **Example**           |
