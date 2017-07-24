@@ -11,3 +11,9 @@ $ curl -sSf https://sh.rustup.rs | env -u CARGO_HOME sh -s -- -y --default-toolc
 ```
 $ git clone https://github.com/oSoc17/lopeningent_backend
 ```
+
+4. Install python dependencies
+```
+$ cd lopeningent_backend/server
+$ pip install -r requirements.txt
+```
