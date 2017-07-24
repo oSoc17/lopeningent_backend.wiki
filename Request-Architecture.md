@@ -45,12 +45,19 @@ Updates or inserts the statistics of the user corresponding to the received toke
 ## Body Structure
         
 **android_token**
+
 **avg_heartrate**: Average heartrate of the user
+
 **avg_distance**: Average distance that the user runs
+
 **tot_distance**: Total distance ran
+
 **tot_duration**: Total time spent running
+
 **avg_duration**: Average duration of a run
+
 **runs**: Amount of runs the user made
+
 **edit_time**: [Epoch](https://en.wikipedia.org/wiki/Unix_time) time for when the stats were last edited in milliseconds
 
 # `/poi/coords`
