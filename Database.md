@@ -34,8 +34,6 @@
 
 ## 3. POI Table
 
-The `pois` table holds all the POI points and their metadata. This data gets evaluated by a preprocessing algorithm and updates the edge metadata for the routing algorithm. It is also used to return a list of interesting points to display them on the map for better lookup by the users.
-
 | **Column Name** | **Type**     | **Example**     		  |
 |-----------------|:------------:|-------------------------------:|
 | pid         	  | SERIAL	 | 234245125161                   |
@@ -49,8 +47,6 @@ The `pois` table holds all the POI points and their metadata. This data gets eva
 | pois_pkey           | PRIMARY KEY   | pid   	      |
 
 ## 4. Users Table
-
-The user id that is stored in this table is the same id that is used by firebase. The other fields are just statistics of the user, that are given by the application.
 
 | **Column Name** | **Type**     | **Example**     	          |
 |-----------------|:------------:|-------------------------------:|
