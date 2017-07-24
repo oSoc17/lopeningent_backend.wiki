@@ -1,6 +1,6 @@
 Since we're using Docker, it's actually quite trivial to deploy the entire application for production. There are two containers running simultaneously: `db` and `server`. The `db` container contains a PostgreSQL database containing our [Database Schema](https://github.com/oSoc17/lopeningent_backend/wiki/Database-Schema). And the `server` container contains the Django HTTP server running on port 8000. 
 
-# Installing the containers with `docker-compose`
+# Installation Instructions
 First of all, make sure your server is correctly setup with user accounts secured with ssh keys, disabled root login through ssh and added a basic firewall. You can use this guide from [DigitalOcean - Initial Server Setup](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04). You also need to install a version of Docker, which is demonstrated in this guide from [DigitalOcean - How To Install and Use Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04).
 
 The first step is to clone the latest release to your server, it's advised you place it in some location where other users can access it too. We can also set up some additional permissions.
