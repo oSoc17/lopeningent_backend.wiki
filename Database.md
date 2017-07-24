@@ -1,13 +1,12 @@
 We've decided to go for a relational database system to store all the node, edge, logging and user information, namely PostgreSQL. Before this change, all the node and edge information including metadata was stored inside a combination of .json files which had to be reprocessed every time the server started. The user data was stored inside Firebase, and the edge ratings were stored inside mongodb. 
 
-We felt it was nessecary to provide a robust and central data storage solution. This way, we were able to reduce complexity of the preprocessing and algorithm code, and improve the ease of use.
+We felt it was necessary to provide a robust and central data storage solution. This way, we were able to reduce complexity of the preprocessing and algorithm code, and improve the ease of use.
 
 # Table of Contents
-
-    * [1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-node-table)
-    * [2 Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-edge-table)
-    * [3 POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-poi-table)
-    * [4 Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#4-users-table) 
+    - [1 Node Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#1-node-table)
+    - [2 Edge Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#2-edge-table)
+    - [3 POI Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#3-poi-table)
+    - [4 Users Table](https://github.com/oSoc17/lopeningent_backend/wiki/Database#4-users-table) 
 
 ## 1. Node Table
 
@@ -24,7 +23,7 @@ Nodes are not supposed to have metadata. This is attached to edges instead, sinc
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey      	  | PRIMARY KEY	  | nid    	      |
 
-## 2 Edge Table
+## 2. Edge Table
 
 The `edges` table contains an `eid` uniquely identifying every edge so it can be paired up with nodes in the `edge_nodes` table later on. The `meta` column provides storage for a `JSON` structure which contains a key/value mapping between a certain attribute and a boolean signifying if the egde has this attribute. 
 
@@ -41,7 +40,7 @@ We chose to use a JSON structure because this allows for more flexibility if ext
 | edges_pkey      	  | PRIMARY KEY				   | eid      	   |
 | rating_cap          | CHECK if (0.0 <= r <= 5.0) | rating        |
 
-## 3 POI Table
+## 3. POI Table
 
 The `pois` table holds all the POI points and their metadata. This data gets evaluated by a preprocessing algorithm and updates the edge metadata for the routing algorithm. It is also used to return a list of interesting points to display them on the map for better lookup by the users.
 
@@ -57,7 +56,7 @@ The `pois` table holds all the POI points and their metadata. This data gets eva
 |-------------------  |:-------------:|--------------:|
 | pois_pkey      	  | PRIMARY KEY	  | pid   	      |
 
-## 4 Users Table
+## 4. Users Table
 
 The user id that is stored in this table is the same id that is used by firebase. The other fields are just statistics of the user, that are given by the application.
 
