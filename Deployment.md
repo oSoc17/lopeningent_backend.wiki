@@ -1,6 +1,7 @@
 1. Install PostgreSQL
 You can probably find some more detailed guide for this [somewhere else](http://www.stuartellis.name/articles/postgresql-setup/)
 ```
+$ sudo apt update && upgrade -y
 $ sudo apt install -y postgresql
 $ sudo passwd postgres
 $ su postgres -c "psql"
