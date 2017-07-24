@@ -5,6 +5,8 @@
 | nid         	  | SERIAL    | 234245125161          |
 | coord       	  | POINT     | (53.0033, 3.8524)     |
 
+### Constraints
+
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey          | PRIMARY KEY   | nid    	      |
@@ -18,6 +20,8 @@
 | tags       	  | VARCHAR(128)[]  | ["Water", "Tourism", "Park"] 	    |
 | to_node         | INTEGER         | 234245125161                          |
 | from_node       | INTEGER         | 234512315166                          |
+
+### Constraints
 
 | **Constraint Name** | **Type**                   | **Column(s)**          |
 |---------------------|:--------------------------:|-----------------------:|
@@ -36,6 +40,8 @@
 | coord      	  | POINT	 | (53.0033, 3.8524)  	          |
 | type    	  | VARCHAR(128) | "tourism"			  |
 
+### Constraints
+
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | pois_pkey           | PRIMARY KEY   | pid   	      |
@@ -53,6 +59,8 @@
 | avg_duration	  | INTEGER 	 |  35 (sec)			  |
 | runs		  | INTEGER 	 |  10				  |
 | edit_time       | BIGINT       |  12314151 (msec)               |
+
+### Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
