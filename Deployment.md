@@ -17,3 +17,9 @@ $ git clone https://github.com/oSoc17/lopeningent_backend
 $ cd lopeningent_backend/server
 $ pip install -r requirements.txt
 ```
+
+5. Compile the rust source code
+```
+$ cd lopeningent_backend/server
+$ cargo build --release
+```
