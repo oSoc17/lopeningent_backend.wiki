@@ -1,17 +1,17 @@
-## Node Table
+# Node Table
 
 | **Column Name** | **Type**  | **Example**           |
 |-----------------|:---------:|----------------------:|
 | nid         	  | SERIAL    | 234245125161          |
 | coord       	  | POINT     | (53.0033, 3.8524)     |
 
-### Constraints
+## Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey          | PRIMARY KEY   | nid    	      |
 
-## Edge Table
+# Edge Table
 
 | **Column Name** | **Type**        | **Example**         		    |
 |-----------------|:---------------:|--------------------------------------:|
@@ -21,7 +21,7 @@
 | to_node         | INTEGER         | 234245125161                          |
 | from_node       | INTEGER         | 234512315166                          |
 
-### Constraints
+## Constraints
 
 | **Constraint Name** | **Type**                   | **Column(s)**          |
 |---------------------|:--------------------------:|-----------------------:|
@@ -30,7 +30,7 @@
 | from_fkey           | FOREIGN KEY                | from_node -> nodes.nid |
 | rating_cap          | CHECK if (0.0 <= r <= 5.0) | rating                 |
 
-## POI Table
+# POI Table
 
 | **Column Name** | **Type**     | **Example**     		  |
 |-----------------|:------------:|-------------------------------:|
@@ -40,13 +40,13 @@
 | coord      	  | POINT	 | (53.0033, 3.8524)  	          |
 | type    	  | VARCHAR(128) | "tourism"			  |
 
-### Constraints
+## Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | pois_pkey           | PRIMARY KEY   | pid   	      |
 
-## Users Table
+# Users Table
 
 | **Column Name** | **Type**     | **Example**     	          |
 |-----------------|:------------:|-------------------------------:|
@@ -60,7 +60,7 @@
 | runs		  | INTEGER 	 |  10				  |
 | edit_time       | BIGINT       |  12314151 (msec)               |
 
-### Constraints
+## Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
