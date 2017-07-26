@@ -19,8 +19,8 @@ Every POI set has the following structure:
     ]
 }
 ```
-If you want a real example you can look inside data/poisets at any of the already existing sets.
-Save the file as `<your-name-here>.json` inside the data/poisets folder.
+If you want a real example you can look inside `data/poisets` at any of the already existing sets.
+Save the file as `<your-name-here>.json` inside the `data/poisets` folder.
 
 # Updating the database
 To make the app use the new set, all you have to do is run the `data/update.sh` shell script and restart the server.
