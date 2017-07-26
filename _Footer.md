@@ -1,5 +1,3 @@
-MIT LICENSE
-Copyright (c) 2017 Tim Baccaert
-Copyright (c) 2017 Krishna Kumar Thirukokaranam Chandrasekar
-Copyright (c) 2017 Redouane Arroubai
-Copyright (c) 2017 Gregory De Crock 
+**MIT LICENSE**
+_Copyright (c) 2017_ 
+Tim Baccaert, Krishna Kumar Thirukokaranam Chandrasekar, Redouane Arroubai, Gregory De Crock 
