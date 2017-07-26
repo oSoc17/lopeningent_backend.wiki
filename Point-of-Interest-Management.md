@@ -1,3 +1,7 @@
+Adding new points of interest to the application is really easy. You can look below for the provided format in which your points should be. You can look at the python script in `data/poisettools` if you need some help with getting a script to generate these files for you. 
+
+POIs are also stored in the database, but the only way to add them is through the `data/update.sh` shell script as described below. 
+
 # JSON Structure
 
 Every POI set has the following structure:
