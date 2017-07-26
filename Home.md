@@ -5,3 +5,4 @@ Welcome to the #LopenInGent wiki page. We've got all kinds of information about 
 * [Database Schema](https://github.com/oSoc17/lopeningent_backend/wiki/Database-Schema)
 * [Deployment](https://github.com/oSoc17/lopeningent_backend/wiki/Deployment)
 * [Request Architecture](https://github.com/oSoc17/lopeningent_backend/wiki/Request-Architecture)
+* [Point of Interest Management](https://github.com/oSoc17/lopeningent_backend/wiki/Point-of-Interest-Management)
