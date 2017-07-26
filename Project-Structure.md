@@ -3,7 +3,7 @@ You can think of the backend project as 2 projects in one. It actually contains 
 # Data
 
 ```
-Data \
+data\
      | (this script updates the database)
      | update.sh
      |
@@ -21,9 +21,50 @@ Data \
      |
      | (this directory has some tools for poi set generation)
      | poisettools\ 
+-----+
 ```
 
 # Server
 ```
-comming soon
+server\
+      | (folder containing the algorithm in Rust)
+      | lib\
+           | (folder containing the FFI interface)
+           | interface\
+           |
+           | (folder containing the algorithm implementation)
+           | graph\
+      |----+
+      | (folder containing the Python HTTP server)
+      | server\
+               | (contains request handling code)
+               | interface\
+               |
+               | (contains logic for controlling the algorithm)
+               | logic\
+               |
+               | (contains a few model classes for edges, nodes & users)
+               | model\
+               |
+               | (contains the route initialization script)
+               | static\
+               |
+               | (contains the database interaction code)
+               | database.py
+               | 
+               | (contains configuration settings)
+               | config.py
+               |
+               | (contains the URL mapping)
+               | urls.py
+      |--------+
+      | (Django's server management script)
+      | manage.py
+      |
+      | (file containing the Python dependencies)
+      | requirements.txt
+      |
+      | (file containing the Rust dependencies)
+      | Cargo.toml
+------+
 ```
