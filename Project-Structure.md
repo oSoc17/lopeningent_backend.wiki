@@ -4,10 +4,16 @@ You can think of the backend project as 2 projects in one. It actually contains 
 
 ```
 Data \
----- | -> update.sh (this script updates the database)
----- | -> manage.py (don't call this directly, does the actual legwork)
----- | -> manage_config.py (this contains connection details for the database)
----- | -> lopeningent_schema.sql (this contains the SQL schema which should be used to init the db)
----- | -> poisets\ (this directory has the POI sets, see the appropriate wiki page for more info)
----- | -> poisettools\ (this directory has some tools for poi set generation)
+     | (this script updates the database)
+     | update.sh
+     | (don't call this directly, does the actual legwork)
+     | manage.py 
+     | (this contains connection details for the database)
+     | manage_config.py
+     | (this contains the SQL schema which should be used to init the db)
+     | lopeningent_schema.sql 
+     | (this directory has the POI sets, see the appropriate wiki page for more info)
+     | poisets\ 
+     | (this directory has some tools for poi set generation)
+     | poisettools\ 
 ```
