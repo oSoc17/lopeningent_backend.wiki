@@ -82,12 +82,8 @@ Gives a response with all the points of interest according to a list of tags, it
 }
 ```
 
-## Body Structure
-
 # `/poi/types/`
 
 ## Description
 Gives all the possible POI-tags the server accepts and returns it as an array.
-
-## Body Structure
 
