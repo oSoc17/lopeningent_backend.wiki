@@ -35,6 +35,7 @@ server\
            | (folder containing the algorithm implementation)
            | graph\
       |----+
+      |
       | (folder containing the Python HTTP server)
       | server\
                | (contains request handling code)
@@ -58,6 +59,7 @@ server\
                | (contains the URL mapping)
                | urls.py
       |--------+
+      |
       | (Django's server management script)
       | manage.py
       |
