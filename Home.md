@@ -1,3 +1,7 @@
+Welcome to the #LopenInGent wiki page. We've got all kinds of information about the server, algorithm, deployment and maintenance of the application.
+
 # Table of Contents
 
 * [Database Schema](https://github.com/oSoc17/lopeningent_backend/wiki/Database-Schema)
+* [Deployment](https://github.com/oSoc17/lopeningent_backend/wiki/Deployment)
+* [Request Architecture](https://github.com/oSoc17/lopeningent_backend/wiki/Request-Architecture)
