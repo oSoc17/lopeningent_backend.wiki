@@ -6,14 +6,19 @@ You can think of the backend project as 2 projects in one. It actually contains 
 Data \
      | (this script updates the database)
      | update.sh
+     |
      | (don't call this directly, does the actual legwork)
      | manage.py 
+     |
      | (this contains connection details for the database)
      | manage_config.py
+     |
      | (this contains the SQL schema which should be used to init the db)
      | lopeningent_schema.sql 
+     |
      | (this directory has the POI sets, see the appropriate wiki page)
      | poisets\ 
+     |
      | (this directory has some tools for poi set generation)
      | poisettools\ 
 ```
