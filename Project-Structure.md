@@ -12,7 +12,7 @@ Data \
      | manage_config.py
      | (this contains the SQL schema which should be used to init the db)
      | lopeningent_schema.sql 
-     | (this directory has the POI sets, see the appropriate wiki page for more info)
+     | (this directory has the POI sets, see the appropriate wiki page)
      | poisets\ 
      | (this directory has some tools for poi set generation)
      | poisettools\ 
