@@ -31,3 +31,20 @@ $ pip install -r requirements.txt
 $ cd lopeningent_backend/server
 $ cargo build --release
 ```
+
+6. Load the database schema
+```
+$ cd lopeningent_backend/data
+$ psql --user postgres < lopeningent_schema.sql
+```
+
+7. Run the data preprocessing algorithm and populate the database
+```
+$ ./update.sh
+```
+
+8. Run the gunicorn server
+```
+$ cd ../server
+$ gunicorn server.wsgi --bind localhost:8000 --workers 1 --timeout 300
+```
