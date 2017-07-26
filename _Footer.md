@@ -1,5 +1,7 @@
 **MIT LICENSE** - 
-_Copyright (c) 2017_  - **Partners:** _imec_ - _IDLab_ - _Ghent University_
+_Copyright (c) 2017_  
+
+**Partners:** _imec_ - _IDLab_ - _Ghent University_
 
 Gerwin Dox **-**
 Simon Neuville **-**
