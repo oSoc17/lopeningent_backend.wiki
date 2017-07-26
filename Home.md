@@ -2,6 +2,7 @@ Welcome to the #LopenInGent wiki page. We've got all kinds of information about 
 
 # Table of Contents
 
+* [Project Structure](https://github.com/oSoc17/lopeningent_backend/wiki/Project-Structure)
 * [Database Schema](https://github.com/oSoc17/lopeningent_backend/wiki/Database-Schema)
 * [Deployment](https://github.com/oSoc17/lopeningent_backend/wiki/Deployment)
 * [Request Architecture](https://github.com/oSoc17/lopeningent_backend/wiki/Request-Architecture)
