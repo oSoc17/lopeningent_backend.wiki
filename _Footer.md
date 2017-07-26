@@ -1,6 +1,8 @@
 **Partners** 
 
-_imec_ **-** _IDLab_ **-** _Ghent University_
+_imec_ **-** 
+_IDLab_ **-** 
+_Ghent University_
 
 **Students**
 
