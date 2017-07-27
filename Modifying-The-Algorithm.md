@@ -15,3 +15,7 @@ This can all be done inside the `server/interface/routes.py` file. Inside the fu
 # Modifying other aspects of the algorithm
 
 You can do most other tweaks in the `lib/interface/src/lib.rs` file. There's a function `generate_route<G : GraphTrait<V=Node, E=Edge>>(graph : &'static G, start_node : usize, config : Configuration) -> DijkstraIterator` which  creates a DijkstraIterator. The function that creates this iterator accepts 2 closures called `map_fn` and `filter_fn` . You can use `map_fn` for edge manipulation and you can use `filter_fn` to limit edges in size. There's also something similar in the Python code called `map_graph` in the `server/logic/graph/graph.py` file that does this on the python level, however I would refrain from using it all over the place cause it imposes a bigger penalty on performance. It's currently used for modifier calculation and the initialization of the graph.
+
+# Known bugs
+
+In the `lib/interface/lib.rs` modifier function you should consider changing the edge.modifier to be an additive modifier rather than a multiplicative one since this will solve a class of bugs related to edges with a single POI.
