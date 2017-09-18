@@ -1,4 +1,6 @@
-# `nodes` Table
+# Master branch
+
+## `nodes` Table
 
 | **Column Name** | **Type**  | **Example**           |
 |-----------------|:---------:|----------------------:|
@@ -6,13 +8,13 @@
 | coord       	  | POINT     | (53.0033, 3.8524)     |
 | poi_id          | INTEGER[] | ([2148,413,3976])     |
 
-## Constraints
+### Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | nodes_pkey          | PRIMARY KEY   | nid    	      |
 
-# `edges` Table
+## `edges` Table
 
 | **Column Name** | **Type**        | **Example**         		    |
 |-----------------|:---------------:|--------------------------------------:|
@@ -22,7 +24,7 @@
 | to_node         | INTEGER         | 234245125161                          |
 | from_node       | INTEGER         | 234512315166                          |
 
-## Constraints
+### Constraints
 
 | **Constraint Name** | **Type**                   | **Column(s)**          |
 |---------------------|:--------------------------:|-----------------------:|
@@ -31,7 +33,7 @@
 | from_fkey           | FOREIGN KEY                | from_node -> nodes.nid |
 | rating_cap          | CHECK if (0.0 <= r <= 5.0) | rating                 |
 
-# `pois` Table
+## `pois` Table
 
 | **Column Name** | **Type**     | **Example**     		  |
 |-----------------|:------------:|-------------------------------:|
@@ -41,13 +43,13 @@
 | coord      	  | POINT	 | (53.0033, 3.8524)  	          |
 | type    	  | VARCHAR(128) | "tourism"			  |
 
-## Constraints
+### Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | pois_pkey           | PRIMARY KEY   | pid   	      |
 
-# `users` Table
+## `users` Table
 
 | **Column Name** | **Type**     | **Example**     	          |
 |-----------------|:------------:|-------------------------------:|
@@ -61,8 +63,32 @@
 | runs		  | INTEGER 	 |  10				  |
 | edit_time       | BIGINT       |  12314151 (msec)               |
 
-## Constraints
+### Constraints
 
 | **Constraint Name** | **Type**      | **Column(s)** |
 |-------------------  |:-------------:|--------------:|
 | users_pkey          | PRIMARY KEY   | uid	      |
+
+# Encapsulation branch
+
+Mostly identical to the master branch, with the following changes:
+
+## `nodes` Table
+
+| **Column Name** | **Type**  | **Example**           |
+|-----------------|:---------:|----------------------:|
+| nid         	  | SERIAL    | 234245125161          |
+| lat       	  | DOUBLE PRECISION     | 53.0033    |
+| lon             | DOUBLE PRECISION     |3.8524      |
+
+
+## `pois` Table
+
+| **Column Name** | **Type**     | **Example**     		  |
+|-----------------|:------------:|-------------------------------:|
+| pid         	  | SERIAL	 | 234245125161                   |
+| name      	  | VARCHAR(128) | "Gravensteen"  		  |
+| description     | TEXT	 | "Medieval castle built in..."  |
+| lat       	  | DOUBLE PRECISION     | 53.0033    |
+| lon             | DOUBLE PRECISION     |3.8524      |
+| type    	  | VARCHAR(128) | "tourism"			  |
