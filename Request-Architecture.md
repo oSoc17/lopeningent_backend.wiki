@@ -10,9 +10,7 @@ When using this request the server generates a route starting and ending in a ce
 
 **lon**: coordinate longitude
 
-**min_length**: minimum route length
-
-**max_length**: maximum route length (please keep this atleast 1km bigger than min_length)
+**distance**: The route distance
 
 **tags**: the requested POI's
 
