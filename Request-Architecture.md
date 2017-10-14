@@ -16,6 +16,8 @@ When using this request the server generates a route starting and ending in a ce
 
 **type**: the response type. See the geojson.respond_path function for more details
 
+**** Special Note ----- In order to have the poi points in the route,one must have to use type = directions or coordinates
+
 # `/route/return/`
 
 ## Description
