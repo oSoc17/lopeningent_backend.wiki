@@ -11,7 +11,8 @@ Maxim Deweirdt **-**
 Nick Aelterman **-**
 Olivier Cammaert
 
-**Supervisor** 
+**Supervisor**
+
 Krishna Kumar Thirukokaranam Chandrasekar **-**
 Florian Vandcastele **-**
 Steven Verstockt
