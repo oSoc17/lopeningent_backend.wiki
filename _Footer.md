@@ -8,8 +8,7 @@ Hendrik Depauw **-**
 Lorenz van Herwaarden **-**
 Maxim Deweirdt **-**
 Nick Aelterman **-**
-Olivier Cammaert
-
+Olivier Cammaert  
 **Supervisor**  
 Krishna Kumar Thirukokaranam Chandrasekar **-**
 Florian Vandecasteele **-**
