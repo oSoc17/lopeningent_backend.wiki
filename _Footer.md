@@ -1,7 +1,5 @@
 **Students**
-
 Gerwin Dox **-**
-Krishna Kumar Thirukokaranam Chandrasekar **-**
 Tim Baccaert **-**
 Redouane Arroubai **-**
 Simon Neuville **-**
@@ -11,3 +9,8 @@ Lorenz van Herwaarden **-**
 Maxim Deweirdt **-**
 Nick Aelterman **-**
 Olivier Cammaert
+
+Supervisor
+Krishna Kumar Thirukokaranam Chandrasekar **-**
+Florian Vandcastele
+Steven Verstockt
