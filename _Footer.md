@@ -9,7 +9,7 @@ Lorenz van Herwaarden **-**
 Maxim Deweirdt **-**
 Nick Aelterman **-**
 Olivier Cammaert  
-**Supervisor**  
+**Supervisors**  
 Krishna Kumar Thirukokaranam Chandrasekar **-**
 Florian Vandecasteele **-**
 Steven Verstockt
