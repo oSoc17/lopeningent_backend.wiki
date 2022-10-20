@@ -43,8 +43,9 @@ $ psql --user postgres < lopeningent_schema.sql
 $ ./update.sh
 ```
 
-8. Run the gunicorn server
+8. Run the server
 ```
 $ cd ../server
-$ gunicorn server.wsgi --bind localhost:8000 --workers 1 --timeout 300
+$ #gunicorn server.wsgi --bind localhost:8000 --workers 1 --timeout 300
+$ ./deploy.sh
 ```
