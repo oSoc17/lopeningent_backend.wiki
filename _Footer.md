@@ -2,9 +2,9 @@
 
 Gerwin Dox **-**
 Krishna Kumar Thirukokaranam Chandrasekar **-**
-Simon Neuville **-**
 Tim Baccaert **-**
 Redouane Arroubai **-**
+Simon Neuville **-**
 Gregory De Crock **-**
 Hendrik Depauw **-**
 Lorenz van Herwaarden **-**
