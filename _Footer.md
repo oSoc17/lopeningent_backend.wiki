@@ -1,5 +1,4 @@
-**Students**
-
+**Students**  
 Gerwin Dox **-**
 Tim Baccaert **-**
 Redouane Arroubai **-**
@@ -11,8 +10,7 @@ Maxim Deweirdt **-**
 Nick Aelterman **-**
 Olivier Cammaert
 
-**Supervisor**
-
+**Supervisor**  
 Krishna Kumar Thirukokaranam Chandrasekar **-**
 Florian Vandecasteele **-**
 Steven Verstockt
