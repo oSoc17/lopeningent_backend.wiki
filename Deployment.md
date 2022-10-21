@@ -13,7 +13,7 @@ $ ALTER USER postgres PASSWORD xxxxx
 ```
 $ sudo apt update && upgrade -y
 $ sudo apt install -y libncurses5-dev python2.7-dev libffi-dev libgeos-dev libspatialindex-dev python3-pip osmosis curl
-$ curl -sSf https://sh.rustup.rs | env -u CARGO_HOME sh -s -- --no-modify-path --default-toolchain 1.18.0
+$ curl -sSf https://sh.rustup.rs | env -u CARGO_HOME sh -s -- --no-modify-path --default-toolchain 1.20.0
 $ source "$HOME/.cargo/env"
 ```
 
