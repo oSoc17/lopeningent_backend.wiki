@@ -6,12 +6,13 @@ $ sudo apt install -y postgresql
 $ sudo passwd postgres
 $ su postgres -c "psql"
 $ ALTER USER postgres PASSWORD xxxxx
+# \q
 ```
 
 2. Install dependencies
 ```
 $ sudo apt update && upgrade -y
-$ sudo apt install -y libncurses5-dev python2.7-dev libffi-dev libgeos-dev libspatialindex-dev python-pip osmosis curl
+$ sudo apt install -y libncurses5-dev python2.7-dev libffi-dev libgeos-dev libspatialindex-dev python3-pip osmosis curl
 $ curl -sSf https://sh.rustup.rs | env -u CARGO_HOME sh -s -- -y --default-toolchain 1.18.0
 ```
 
